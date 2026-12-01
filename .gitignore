@@ -1,0 +1,10 @@
+
+xsim.dir/
+.Xil/
+*.log
+*.pb
+*.jou
+*.wdb
+*.str
+webtalk*
+files.f
